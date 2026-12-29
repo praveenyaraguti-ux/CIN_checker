@@ -1,0 +1,249 @@
+.about-wrapper {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  position: relative;
+  background: url('../assets/background.png') center/cover;
+  background-attachment: fixed;
+}
+
+.about-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.about-wrapper > * {
+  position: relative;
+  z-index: 1;
+}
+
+.about {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about h1 {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 2.5rem;
+}
+
+.about-card {
+  padding: 2rem;
+  margin-bottom: 2rem;
+  animation: slideIn 0.5s ease-out;
+}
+
+.about-card:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.about-card:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.about-card:nth-child(4) {
+  animation-delay: 0.3s;
+}
+
+.about-card h2 {
+  margin-bottom: 1.5rem;
+}
+
+.about-card p {
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+  margin: 1rem 0;
+}
+
+.tech-item {
+  text-align: center;
+  padding: 1rem;
+  background: rgba(0, 217, 255, 0.05);
+  border-radius: 8px;
+  border: 1px solid rgba(0, 217, 255, 0.1);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.title-icon,
+.tech-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--neon-cyan);
+  background: rgba(0, 217, 255, 0.1);
+  border: 1px solid rgba(0, 217, 255, 0.35);
+  box-shadow: 0 0 14px rgba(0, 217, 255, 0.25);
+}
+
+.title-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.tech-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  margin: 0 auto 0.75rem;
+  display: flex;
+}
+
+.dev-cta {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.dev-cta .icon {
+  margin-top: 4px;
+}
+
+.tech-item h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.tech-item p {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.features-list li {
+  padding: 0.75rem 0;
+  padding-left: 2rem;
+  position: relative;
+  color: var(--text-secondary);
+}
+
+.features-list li:before {
+  content: '◇';
+  position: absolute;
+  left: 0;
+  color: var(--neon-blue);
+  font-weight: bold;
+}
+
+.developer-section {
+  margin-top: 3rem;
+}
+
+.developer-content {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.developer-photo {
+  display: flex;
+  justify-content: center;
+}
+
+.developer-photo img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid var(--neon-blue);
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.4);
+  object-fit: cover;
+}
+
+.developer-info h2 {
+  color: var(--neon-cyan);
+  margin-bottom: 0.5rem;
+}
+
+.dev-name {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+  background: linear-gradient(135deg, var(--neon-blue) 0%, var(--neon-cyan) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dev-title {
+  font-size: 1.1rem;
+  color: var(--neon-blue);
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.dev-bio {
+  margin-top: 1rem;
+}
+
+.dev-bio p {
+  margin-bottom: 1rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.dev-bio strong {
+  color: var(--text-primary);
+}
+
+.dev-cta {
+  color: var(--neon-cyan) !important;
+  font-weight: 600;
+  margin-top: 1.5rem !important;
+}
+
+@media (max-width: 768px) {
+  .developer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .developer-photo {
+    justify-content: center;
+  }
+
+  .developer-photo img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .dev-name {
+    font-size: 1.5rem;
+  }
+  .about h1 {
+    font-size: 1.75rem;
+  }
+
+  .about-card {
+    padding: 1.5rem;
+  }
+
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,21 @@
+.footer {
+  margin: 2rem 0.5rem 0.5rem;
+  padding: 2rem;
+  text-align: center;
+  border-top: 1px solid rgba(0, 217, 255, 0.1);
+}
+
+.footer-content p {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.footer a {
+  margin: 0 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.footer a:hover {
+  color: var(--neon-cyan);
+  text-shadow: 0 0 10px var(--neon-cyan);
+}

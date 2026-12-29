@@ -1,22 +1,19 @@
 # CIN Checker Pro project
 
-12/30/2026, 12:46:43 AM  
-<https://claude.ai/share/42223379-64aa-4e91-9dff-52d8b137acda>
-
----
+## user
 
 > I am building a take-home project called "CIN Checker Pro" for a company called FileSure. It is a web app that validates Indian Corporate Identity Numbers (CIN) and LLP Identification Numbers (LLPIN) in bulk.
 >
 >
-> Techstack i want to use is  Python Flask REST API backend, React frontend to Create React App, SQLite for history. I am on Windows with Python 3.12 and Node 18+.
+ Techstack i want to use is  Python Flask REST API backend, React frontend to Create React App, SQLite for history. I am on Windows with Python 3.12 and Node 18+.
 >
->
-> Work with me whenever i am stuck
+
+ Work with me whenever i am stuck
 
 Happy to work through it with you. Your stack suits this well, with one caveat: **Create React App was deprecated in 2025**. If the brief requires it, use it and note that in your README. If it only says "React", I'd use Vite.
 
 **Formats to validate**
-
+##claude
 - **CIN** is 21 characters, such as `U72200KA2015PTC082988`: listing status (L/U), industry code (5 digits), state (2 letters), incorporation year (4 digits), company type (3 letters) and registration number (6 digits).
 - **LLPIN** looks like `AAB-1234`: 3 letters, a hyphen and 4 digits.
 
